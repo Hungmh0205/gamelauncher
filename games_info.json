@@ -1,0 +1,118 @@
+{
+  "games\\MC-Launcher-5.0.lnk": {
+    "display_name": "Minecraft Pe"
+  },
+  "games\\touhou_luna_nights.lnk": {
+    "display_name": "Touhou Luna Nights",
+    "artwork_path": "icons\\touhou_luna_nights_igdb_artwork.jpg",
+    "artwork_filename": "touhou_luna_nights_igdb_artwork.jpg"
+  },
+  "games\\Bootstrapper.exe": {
+    "display_name": "Google Play Games beta",
+    "artwork_filename": "Bootstrapper_custom_artwork.jpg",
+    "artwork_path": "icons\\Bootstrapper_custom_artwork.jpg"
+  },
+  "games\\Minecraft.lnk": {
+    "artwork_path": "icons\\Minecraft_custom_artwork.jpg",
+    "display_name": "Tlauncher",
+    "artwork_filename": "Minecraft_custom_artwork.jpg"
+  },
+  "games\\Shadow Fight 4 Arena.lnk": {
+    "artwork_path": "icons\\Shadow Fight 4 Arena_igdb_artwork.jpg",
+    "artwork_filename": "Shadow Fight 4 Arena_igdb_artwork.jpg"
+  },
+  "games\\Minecraft (2).lnk": {
+    "artwork_path": "icons\\Minecraft (2)_custom_artwork.jpg",
+    "display_name": "Minecraft: Pocket Edition",
+    "artwork_filename": "Minecraft (2)_custom_artwork.jpg"
+  },
+  "games\\SMP Server.lnk": {
+    "artwork_filename": "SMP Server_custom_artwork.jpg",
+    "artwork_path": "icons\\SMP Server_custom_artwork.jpg"
+  },
+  "game_order": [
+    {
+      "path": "games\\Minecraft.lnk",
+      "name": "Tlauncher",
+      "order": 0
+    },
+    {
+      "path": "games\\Minecraft (2).lnk",
+      "name": "Minecraft: Pocket Edition",
+      "order": 1
+    },
+    {
+      "path": "games\\Shadow Fight 4 Arena.lnk",
+      "name": "Shadow Fight 4 Arena",
+      "order": 2
+    },
+    {
+      "path": "games\\dead cells.lnk",
+      "name": "DeadCells",
+      "order": 3
+    },
+    {
+      "path": "games\\Bleach vs Naruto.lnk",
+      "name": "Bleach vs Naruto (540+)",
+      "order": 4
+    },
+    {
+      "path": "games\\Hollow Knight Silksong.lnk",
+      "name": "Hollow Knight Silksong",
+      "order": 5
+    },
+    {
+      "path": "games\\touhou_luna_nights.lnk",
+      "name": "Touhou Luna Nights",
+      "order": 6
+    }
+  ],
+  "games\\dead cells.lnk": {
+    "artwork_filename": "dead cells_igdb_artwork.jpg",
+    "artwork_path": "icons\\dead cells_igdb_artwork.jpg",
+    "display_name": "DeadCells"
+  },
+  "games\\startserver.exe": {
+    "artwork_filename": "startserver_custom_artwork.jpg",
+    "artwork_path": "icons\\startserver_custom_artwork.jpg",
+    "display_name": "SMP server"
+  },
+  "games\\start.cmd - Shortcut.lnk": {
+    "display_name": "SMP Server",
+    "artwork_filename": "start.cmd - Shortcut_custom_artwork.jpg",
+    "artwork_path": "icons\\start.cmd - Shortcut_custom_artwork.jpg"
+  },
+  "games\\Bleach vs Naruto.lnk": {
+    "artwork_filename": "Bleach vs Naruto_igdb_artwork.jpg",
+    "artwork_path": "icons\\Bleach vs Naruto_igdb_artwork.jpg",
+    "display_name": "Bleach vs Naruto (540+)"
+  },
+  "games\\Hollow Knight Silksong.lnk": {
+    "artwork_filename": "Hollow Knight Silksong_igdb_artwork.jpg",
+    "artwork_path": "icons\\Hollow Knight Silksong_igdb_artwork.jpg"
+  },
+  "games\\launcher.lnk": {
+    "display_name": "BloodStrike"
+  },
+  "games\\Blood Strike.lnk": {
+    "artwork_filename": "Blood Strike_igdb_artwork.jpg",
+    "artwork_path": "icons\\Blood Strike_igdb_artwork.jpg"
+  },
+  "games\\Mobile Legends Bang Bang.lnk": {
+    "artwork_filename": "Mobile Legends Bang Bang_igdb_artwork.jpg",
+    "artwork_path": "icons\\Mobile Legends Bang Bang_igdb_artwork.jpg"
+  },
+  "games\\OAC.lnk": {
+    "artwork_filename": "OAC_igdb_artwork.jpg",
+    "artwork_path": "icons\\OAC_igdb_artwork.jpg",
+    "display_name": "One-armed cook"
+  },
+  "games\\Honor of Kings.lnk": {
+    "artwork_filename": "Honor of Kings_igdb_artwork.jpg",
+    "artwork_path": "icons\\Honor of Kings_igdb_artwork.jpg"
+  },
+  "games\\The Wolf.lnk": {
+    "artwork_filename": "The Wolf_custom_artwork.jpg",
+    "artwork_path": "icons\\The Wolf_custom_artwork.jpg"
+  }
+}
